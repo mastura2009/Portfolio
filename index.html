@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mastura — Dasturchi & UI/UX dizayner</title>
+  <meta name="description" content="Mastura — Node.js, Python, HTML, CSS va UI/UX bo'yicha dasturchi. Ishlar, ko'nikmalar va aloqa." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <header class="top">
+    <a href="#" class="brand">M<em>.</em></a>
+    <nav class="menu" id="menu">
+      <a href="#about">Haqimda</a>
+      <a href="#skills">Ko'nikmalar</a>
+      <a href="#work">Ishlar</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+    <div class="top-right">
+      <span class="clock" id="clock">--:--</span>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-label="Menyu">Menyu</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <p class="tag fade">Portfolio · <span id="yr"></span></p>
+      <h1 class="hero-title">
+        <span class="line"><span>Mastura —</span></span>
+        <span class="line"><span>kod <em>va</em> dizayn</span></span>
+        <span class="line"><span>orasidagi <i class="pill">ko'prik</i></span></span>
+      </h1>
+      <div class="hero-bottom fade">
+        <p>Men foydalanuvchilar sevadigan interfeyslarni loyihalayman va ularni
+          <b>Node.js</b> hamda <b>Python</b> yordamida to'liq ishlaydigan mahsulotga aylantiraman.</p>
+        <a href="#work" class="round-link" aria-label="Ishlarni ko'rish">
+          <svg viewBox="0 0 100 100"><defs><path id="circle" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0" /></defs>
+            <text><textPath href="#circle">ishlarni ko'rish · ishlarni ko'rish · </textPath></text></svg>
+          <span>↓</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>HTML</span><b>✺</b><span>CSS</span><b>✺</b><span>JavaScript</span><b>✺</b><span>Node.js</span><b>✺</b><span>Python</span><b>✺</b><span>UI/UX</span><b>✺</b><span>Figma</span><b>✺</b>
+        <span>HTML</span><b>✺</b><span>CSS</span><b>✺</b><span>JavaScript</span><b>✺</b><span>Node.js</span><b>✺</b><span>Python</span><b>✺</b><span>UI/UX</span><b>✺</b><span>Figma</span><b>✺</b>
+      </div>
+    </div>
+
+    <!-- ABOUT (bento) -->
+    <section class="block" id="about">
+      <h2 class="label">( Haqimda )</h2>
+      <div class="bento">
+        <div class="tile tile-intro fade">
+          <p class="big">Salom! Men <em>Mastura</em>. Oddiy narsalarni chiroyli, murakkab narsalarni esa <em>oddiy</em> qilishni yaxshi ko'raman.</p>
+        </div>
+        <div class="tile tile-photo fade">
+          <div class="photo">M</div>
+          <!-- Rasm: <img src="mastura.jpg" alt="Mastura"> -->
+        </div>
+        <div class="tile tile-stat fade">
+          <strong data-to="15">0</strong><span>+ tugallangan loyiha</span>
+        </div>
+        <div class="tile tile-stat dark fade">
+          <strong data-to="6">0</strong><span>asosiy texnologiya</span>
+        </div>
+        <div class="tile tile-text fade">
+          <h3>Mening yondashuvim</h3>
+          <p>Har bir loyiha savoldan boshlanadi: <i>bu kimga va nima uchun kerak?</i> Javobni Figma'da maketga, maketni esa toza, tez va moslashuvchan kodga aylantiraman.</p>
+        </div>
+        <div class="tile tile-status fade">
+          <span class="live"></span> Hozir yangi loyihalarga ochiqman
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="block" id="skills">
+      <h2 class="label">( Ko'nikmalar )</h2>
+      <ul class="skill-list">
+        <li class="fade"><span class="idx">01</span><h3>HTML</h3><p>Semantik, qulay va SEO uchun to'g'ri tuzilma</p><span class="lvl">Kuchli</span></li>
+        <li class="fade"><span class="idx">02</span><h3>CSS</h3><p>Grid, Flexbox, animatsiya, responsive dizayn</p><span class="lvl">Kuchli</span></li>
+        <li class="fade"><span class="idx">03</span><h3>JavaScript</h3><p>DOM, asinxron kod, interaktiv interfeyslar</p><span class="lvl">Yaxshi</span></li>
+        <li class="fade"><span class="idx">04</span><h3>Node.js</h3><p>Express, REST API, autentifikatsiya, ma'lumotlar bazasi</p><span class="lvl">Yaxshi</span></li>
+        <li class="fade"><span class="idx">05</span><h3>Python</h3><p>Botlar, avtomatlashtirish, backend skriptlar</p><span class="lvl">Yaxshi</span></li>
+        <li class="fade"><span class="idx">06</span><h3>UI/UX</h3><p>Tadqiqot, wireframe, Figma prototip, dizayn tizimi</p><span class="lvl">Kuchli</span></li>
+      </ul>
+    </section>
+
+    <!-- WORK -->
+    <section class="block" id="work">
+      <h2 class="label">( Tanlangan ishlar )</h2>
+      <div class="work">
+        <a href="#" class="work-item fade" data-color="#e85d3a">
+          <span class="w-num">01</span>
+          <div class="w-main"><h3>Retsept ilovasi</h3><p>UI/UX · Figma · Prototip</p></div>
+          <span class="w-year">2026</span>
+          <div class="w-preview" style="--bg:#e85d3a">🍲</div>
+        </a>
+        <a href="#" class="work-item fade" data-color="#3a6ee8">
+          <span class="w-num">02</span>
+          <div class="w-main"><h3>Kutubxona tizimi</h3><p>Node.js · Express · MongoDB</p></div>
+          <span class="w-year">2026</span>
+          <div class="w-preview" style="--bg:#3a6ee8">📚</div>
+        </a>
+        <a href="#" class="work-item fade">
+          <span class="w-num">03</span>
+          <div class="w-main"><h3>Navbat boti</h3><p>Python · aiogram · SQLite</p></div>
+          <span class="w-year">2025</span>
+          <div class="w-preview" style="--bg:#2f9e6e">🤖</div>
+        </a>
+        <a href="#" class="work-item fade">
+          <span class="w-num">04</span>
+          <div class="w-main"><h3>Gul do'koni sayti</h3><p>HTML · CSS · JavaScript</p></div>
+          <span class="w-year">2025</span>
+          <div class="w-preview" style="--bg:#d94a8c">💐</div>
+        </a>
+        <a href="#" class="work-item fade">
+          <span class="w-num">05</span>
+          <div class="w-main"><h3>Ob-havo paneli</h3><p>JavaScript · API · UI dizayn</p></div>
+          <span class="w-year">2025</span>
+          <div class="w-preview" style="--bg:#c9a227">⛅</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <p class="label light">( Aloqa )</p>
+      <h2 class="contact-title fade">Keling, birga<br /><em>zo'r narsa</em> yaratamiz.</h2>
+      <a href="mailto:masturayoldoshova70@gmail.com" class="mail fade">masturayoldoshova70@gmail.com <span>↗</span></a>
+      <div class="socials fade">
+        <a href="https://github.com/mastura2009" target="_blank" rel="noopener">GitHub</a>
+        <a href="#" id="copyMail">Emailni nusxalash</a>
+      </div>
+      <footer class="foot">
+        <span>© <span id="yr2"></span> Mastura</span>
+        <span>O'zbekiston</span>
+        <a href="#">Yuqoriga ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
